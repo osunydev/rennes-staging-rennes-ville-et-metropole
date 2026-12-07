@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/test-update-slug/"
 slug: "test-update-slug"
 date: 2025-02-10T17:22:13+01:00
-lastmod: 2026-12-07T11:23:21+01:00
+lastmod: 2026-12-07T11:24:42+01:00
 meta:
   hugo:
     permalink: "/test-update-slug/"
@@ -18,7 +18,7 @@ meta:
     slug: "test-update-slug"
   dates:
     created_at: 2025-02-10T17:22:13+01:00
-    updated_at: 2026-12-07T11:23:21+01:00
+    updated_at: 2026-12-07T11:24:42+01:00
     published_at: 2025-02-10T17:22:13+01:00
 search:
   id: "fdcc0d89-d927-47a4-ac3c-78f669d595e9"
@@ -30,7 +30,7 @@ search:
     Page de test légende menus
 
   body: >-
-    <p>Tests icons from api </p>  <p>Fonctionnalité 1</p>  <p>Fonctionnalité 2</p>  <p> Titre  <br>   <br>Chapitre</p>  <p> Titre  <br>Chapitre</p>
+    <p>Tests icons from api </p>  <p>Fonctionnalité 1</p>  <p>Fonctionnalité 2</p>  <p> Titre replié  <br>   <br>Chapitre</p>  <p> Information sur les jours fériés et les vacances scolaires  <br> Jours feriés  <br> ...  <br> Se retrouve imbriqué dans le titre replié du bassin </p>  <p> Titre h2 pour sortir du titre replié  <br>   <br> Jours feriés  <br> ... </p>
 
 breadcrumbs:
   - title: >-
@@ -77,7 +77,7 @@ header_cta:
 
 
 contents_reading_time:
-  seconds: 3
+  seconds: 11
   text: >-
     moins d'une minute
 contents:
@@ -124,9 +124,9 @@ contents:
   - kind: block
     template: title
     title: >-
-      Titre
+      Titre replié
     slug: >-
-      titre
+      titre-replie
     ranks:
       base: 2
       self: 2
@@ -134,7 +134,7 @@ contents:
       active: true
       title: 
         value: >-
-          Titre
+          Titre replié
         heading: 2
 
     data:
@@ -160,9 +160,9 @@ contents:
   - kind: block
     template: chapter
     title: >-
-      Titre
+      Information sur les jours fériés et les vacances scolaires
     slug: >-
-      titre
+      information-sur-les-jours-feries-et-les-vacances-scolaires
     ranks:
       base: 3
       self: 3
@@ -170,14 +170,49 @@ contents:
       active: true
       title: 
         value: >-
-          Titre
+          Information sur les jours fériés et les vacances scolaires
         heading: 3
 
     data:
       layout: no_background
       text: >-
-        <p>Chapitre</p>
+        <ul> <li>Jours feriés</li> <li>...</li> <li>Se retrouve imbriqué dans le titre replié du bassin</li> </ul>
 
+
+
+  - kind: block
+    template: title
+    title: >-
+      Titre h2 pour sortir du titre replié
+    slug: >-
+      titre-h2-pour-sortir-du-titre-replie
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Titre h2 pour sortir du titre replié
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: chapter
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+      layout: no_background
+      text: >-
+        <ul> <li>Jours feriés</li> <li>...</li> </ul>
 
 
 
